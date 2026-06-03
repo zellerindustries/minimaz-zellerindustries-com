@@ -1,0 +1,65 @@
+@font-face {
+    font-display: block;
+    font-family: "bootstrap-icons";
+    src: url("../../node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2") format("woff2"),
+        url("../../node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff") format("woff");
+}
+
+[class*="icon"]::before {
+    display: inline-block;
+    font-family: bootstrap-icons !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    vertical-align: -.125em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Bootstrap Icons personalizzato */
+
+.icon.collection-fill::before {
+    content: "\F2C9";
+}
+
+.icon.rocket-takeoff::before {
+    content: "\F845";
+}
+
+.icon.file-earmark-text::before {
+    content: "\F38B";
+}
+
+.icon.link-45deg::before {
+    content: "\F470";
+}
+
+.icon.lightning-fill::before {
+    content: "\F46E";
+}
+
+.icon.info-circle::before {
+    content: "\F431";
+}
+
+.icon.gear-fill::before {
+    content: "\F3E2";
+}
+
+.icon.download::before {
+    content: "\F30A";
+}
+
+.icon.folder2-open::before {
+    content: "\F3D8";
+}
+
+.icon.sliders::before {
+    content: "\F56B";
+}
+
+.icon.command::before {
+    content: "\F2CF";
+}

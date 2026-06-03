@@ -31,9 +31,11 @@
     "bugs": {
         "url": "https://github.com/zeller-dev/minimaz-cli/issues"
     },
-    "devDependencies": {
+    "dependencies": {
         "bootstrap-icons": "^1.13.1",
-        "minimaz-cli": "^0.5.2",
+        "minimaz-cli": "^0.5.2"
+    },
+    "devDependencies": {
         "serve": "^14.2.5"
     }
 }

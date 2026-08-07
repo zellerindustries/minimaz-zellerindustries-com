@@ -14,10 +14,6 @@
         "build": "npx mz b",
         "start": "npm run build && serve ./dist"
     },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/zeller-dev/minimaz-cli.git"
-    },
     "keywords": [
         "cli",
         "minimal",
@@ -26,10 +22,6 @@
         "project",
         "starter"
     ],
-    "homepage": "https://github.com/zeller-dev/minimaz-cli#readme",
-    "bugs": {
-        "url": "https://github.com/zeller-dev/minimaz-cli/issues"
-    },
     "dependencies": {
         "bootstrap-icons": "^1.13.1",
         "minimaz-cli": "^0.5.2"

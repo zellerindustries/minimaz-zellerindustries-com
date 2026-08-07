@@ -1,7 +1,6 @@
 {
-    "name": "minimaz-cli",
-    "version": "0.4.1",
-    "description": "Minimal project initializer and builder CLI",
+    "name": "minimaz-zellerindustries-com",
+    "version": "0.0.1",
     "author": "MrZeller",
     "license": "MIT",
     "type": "module",
@@ -37,5 +36,8 @@
     },
     "devDependencies": {
         "serve": "^14.2.5"
+    },
+    "allowScripts": {
+        "esbuild@0.28.1": true
     }
 }

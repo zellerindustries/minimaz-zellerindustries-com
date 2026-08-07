@@ -1,265 +1,244 @@
-/* =========================================================
-   GLOBAL RESET
-========================================================= */
+/* ==========================================================================
+   BASE
+   ========================================================================== */
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 html {
   font-size: 16px;
   scroll-behavior: smooth;
-  line-height: 1.6;
 }
 
 body {
-  background-color: var(--bg);
-  color: var(--fg);
-  font-family: var(--font-sans);
   margin: 0;
-}
+  min-height: 100vh;
 
-/* =========================================================
-   STRUCTURAL ELEMENTS
-========================================================= */
-
-section {
-  margin: 3rem auto;
-}
-
-/* =========================================================
-   HEADER
-========================================================= */
-header {
-  text-align: center;
-  padding-block: var(--space-md);
-  border-bottom: 1px solid var(--border);
-}
-
-header h1 {
-  color: var(--accent);
-  font-size: 2rem;
-  margin-bottom: 0.25rem;
-}
-
-main {
-  padding: 0 var(--space-md);
-}
-
-#tagline {
-  color: var(--accent2);
-  font-weight: 500;
-}
-
-/* =========================================================
-   HEADINGS
-========================================================= */
-h2 {
   display: flex;
   align-items: center;
-  line-height: 1;
-  gap: var(--space-md);
-  color: var(--accent);
-  margin-bottom: var(--space-md);
+  justify-content: center;
+
+  padding: var(--space-lg);
+
+  font-family: var(--font-sans);
+  color: var(--fg);
+
+  background:
+    radial-gradient(circle at top, rgba(96, 181, 230, 0.08), transparent 45%),
+    radial-gradient(
+      circle at bottom right,
+      rgba(253, 197, 3, 0.04),
+      transparent 35%
+    ),
+    var(--bg);
+
+  line-height: 1.6;
 }
 
-h2 i {
-  padding: var(--space-md);
-  background-color: var(--accent2);
-  border-radius: 100%;
-  color: var(--bg);
-}
+/* ==========================================================================
+   HERO
+   ========================================================================== */
 
-h2 span {
-  padding: var(--space-md) 0;
-  flex-grow: 1;
-  border-bottom: 2px solid var(--accent);
-}
-
-h3 {
-  color: var(--accent2);
-}
-
-/* =========================================================
-   TYPOGRAPHY
-========================================================= */
-
-ul {
-  padding-left: 1.2rem;
-  list-style: disc;
-}
-
-p {
-  margin-bottom: var(--space-md);
-}
-
-p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================================================
-   CODE BLOCKS
-========================================================= */
-code,
-pre {
-  font-family: var(--font-mono);
-  background-color: var(--code-bg);
-  color: var(--accent2);
-}
-
-pre {
-  padding: var(--space-md);
-  border-radius: var(--radius-sm);
-  overflow-x: auto;
-  border: 1px solid var(--border);
-}
-
-/* =========================================================
-   TABLES
-========================================================= */
-table {
+.hero {
   width: 100%;
-  border-collapse: collapse;
-  margin-top: var(--space-md);
-}
+  max-width: 720px;
 
-th,
-td {
-  text-align: left;
-  padding: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  gap: var(--space-lg);
+
+  padding: 3rem;
+
+  background: var(--card-bg);
+
   border: 1px solid var(--border);
+  border-radius: 18px;
+
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.35),
+    inset 0 1px rgba(255, 255, 255, 0.04);
 }
 
-th {
-  background-color: var(--card-bg);
-  color: var(--accent2);
-}
-
-tr:nth-child(even) {
-  background-color: #151515;
-}
-
-/* =========================================================
-   LINKS
-========================================================= */
-a {
-  color: var(--accent);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-a:hover,
-a:focus {
-  color: var(--accent2);
-  text-decoration: underline;
-  outline: none;
-}
-
-/* =========================================================
-   STATUS BADGES
-========================================================= */
-.status {
-  font-size: 0.75rem;
-  padding: var(--space-xs) var(--space-sm);
-  border-radius: var(--radius-sm);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  background-color: var(--badge-bg);
-  border: 1px solid var(--border);
-}
-
-.status-planned {
-  color: var(--accent);
-}
-
-.status-inprogress {
-  color: var(--accent2);
-}
-
-.status-research {
-  color: #b98cff;
-}
-
-.status-idea {
-  color: #999;
-}
-
-.sr-only {
-  display: none;
-}
-
-.max-width {
-  max-width: 900px;
-}
-
-/* =========================================================
+/* ==========================================================================
    LOGO
-========================================================= */
-header img {
-  display: block;
-  margin: 0 auto var(--space-sm);
-  max-width: 180px;
-  width: 100%;
+   ========================================================================== */
+
+.logo {
+  width: 84px;
   height: auto;
 }
 
-/* =========================================================
-   FOOTER
-========================================================= */
+/* ==========================================================================
+   BADGE
+   ========================================================================== */
 
-.site-footer {
-  margin-top: 4rem;
-  padding: var(--space-lg);
+.badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 0.35rem 0.85rem;
+
+  background: var(--badge-bg);
+
+  border: 1px solid var(--border);
+  border-radius: 999px;
+
+  color: var(--accent);
+
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY
+   ========================================================================== */
+
+h1 {
+  margin: 0;
+
+  color: #fff;
+
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.lead {
+  margin: 0;
+  max-width: 42rem;
+
+  color: var(--fg);
+
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 170px;
+
+  padding: 0.85rem 1.4rem;
+
+  text-decoration: none;
+  font-weight: 600;
+
+  color: #fff;
+
+  background: transparent;
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+
+  border-color: var(--accent);
+
+  box-shadow: 0 10px 24px rgba(96, 181, 230, 0.12);
+}
+
+.btn-primary {
+  color: #111;
+
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-primary:hover {
+  background: #78c3ee;
+  border-color: #78c3ee;
+
+  box-shadow: 0 12px 32px rgba(96, 181, 230, 0.3);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   STATUS
+   ========================================================================== */
+
+.status {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+
+  padding-top: var(--space-lg);
+
   border-top: 1px solid var(--border);
-  font-size: 0.9rem;
-  color: #999;
+
+  width: 100%;
 }
 
-.footer-grid {
-  display: grid;
-  gap: var(--space-lg);
-  margin-bottom: 2rem;
+.status p {
+  margin: 0;
 }
 
-.footer-col h3,
-.footer-col h4 {
-  margin-bottom: var(--space-sm);
-  color: var(--accent);
-}
-
-.footer-col h4 {
-  padding-bottom: var(--space-sm);
-  border-bottom: 2px solid var(--accent);
-}
-
-.footer-col p {
-  margin-bottom: var(--space-sm);
-}
-
-.footer-col ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-col li {
-  margin-top: var(--space-xs);
-}
-
-.footer-col a {
-  color: var(--accent);
-}
-
-.footer-col a:hover {
+.status small {
   color: var(--accent2);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
 }
 
-.footer-bottom {
-  border-top: 1px solid var(--border);
-  padding-top: 1rem;
-  text-align: center;
-  font-size: 0.85rem;
-  color: #777;
+/* ==========================================================================
+   SELECTION
+   ========================================================================== */
+
+::selection {
+  color: #111;
+  background: var(--accent);
+}
+
+/* ==========================================================================
+   MOBILE
+   ========================================================================== */
+
+@media (max-width: 640px) {
+  body {
+    padding: var(--space-md);
+  }
+
+  .hero {
+    padding: 2rem 1.5rem;
+  }
+
+  .actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
 }

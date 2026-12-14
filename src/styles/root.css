@@ -1,0 +1,53 @@
+/* Design tokens. The palette comes from the minimaz logo: charcoal ground, sky blue, yellow. */
+:root {
+  color-scheme: dark;
+
+  --ratio: 1.618;
+
+  /* Colours: ~60% charcoal ground, ~30% surfaces, ~10% blue and yellow */
+  --clr-primary: #5db5ea;
+  --clr-primary-hover: #8fcdf2;
+  --clr-accent: #ffc716;
+  --clr-cta: #ffc716; /* behind dark text */
+  --clr-cta-hover: #ffd84d;
+  --clr-on-cta: #202322;
+  --clr-bg-main: #202322;
+  --clr-bg-alt: #272b2a;
+  --clr-surface: #2a2e2d;
+  --clr-surface-hover: #343938;
+  --clr-code: #161918;
+  --clr-text-main: #eceeed;
+  --clr-text-muted: #aab2af;
+  --clr-border: rgb(255 255 255 / 14%);
+
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Quicksand Variable', var(--font-body);
+  --font-mono:
+    'JetBrains Mono Variable', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  /* Type scale (fluid, golden ratio) */
+  --fs-base: clamp(0.95rem, 0.9rem + 0.4vw, 1.1rem);
+  --fs-sm: max(0.875rem, calc(var(--fs-base) / var(--ratio)));
+  --fs-md: var(--fs-base);
+  --fs-lg: calc(var(--fs-base) * var(--ratio));
+  --fs-xl: calc(var(--fs-base) * var(--ratio) * var(--ratio));
+  --fs-2xl: calc(var(--fs-base) * var(--ratio) * var(--ratio) * 1.2);
+
+  /* Spacing scale (fluid, golden ratio) */
+  --space-base: clamp(0.75rem, 0.6rem + 0.5vw, 1rem);
+  --space-xs: calc(var(--space-base) / var(--ratio));
+  --space-sm: var(--space-base);
+  --space-md: calc(var(--space-base) * var(--ratio));
+  --space-lg: calc(var(--space-base) * var(--ratio) * var(--ratio));
+  --space-xl: calc(var(--space-base) * var(--ratio) * var(--ratio) * var(--ratio));
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast: 0.2s var(--ease);
+
+  --content-max-width: 72rem;
+}

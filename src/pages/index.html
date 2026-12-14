@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>minimaz – Static sites, built with almost nothing</title>
+    <meta
+      name="description"
+      content="minimaz turns plain HTML, CSS and TypeScript into a minified static site with one config file and one command. Fifteen small @minimaz packages."
+    />
+    <meta name="robots" content="__ROBOTS__" />
+    <meta name="author" content="Zeller Industries" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#202322" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" type="application/xml" href="__SITE_URL__/sitemap.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="minimaz" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="minimaz – Static sites, built with almost nothing" />
+    <meta
+      property="og:description"
+      content="minimaz turns plain HTML, CSS and TypeScript into a minified static site with one config file and one command. Fifteen small @minimaz packages."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="minimaz logo: Static sites, built with almost nothing."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="minimaz – Static sites, built with almost nothing" />
+    <meta
+      name="twitter:description"
+      content="minimaz turns plain HTML, CSS and TypeScript into a minified static site with one config file and one command. Fifteen small @minimaz packages."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/og-cover.png" />
+
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-container">
+        <a class="brand" href="/" aria-label="minimaz – home"
+          ><span class="wordmark">minima<span>Z</span></span></a
+        >
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+        <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+        <nav class="main-nav" aria-label="Main">
+          <ul class="reset">
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/packages">Packages</a></li>
+            <li><a href="/#commands">CLI</a></li>
+            <li><a href="/#status">Status</a></li>
+            <li><a href="/#install" class="btn primary">Get started</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">@minimaz/sitekit · Node ≥ 24</p>
+            <h1>Static sites, built with almost nothing.</h1>
+            <p class="lead">
+              minimaz is a small toolkit that turns plain HTML, CSS and TypeScript into a minified
+              static site. One config file, one command, no framework.
+            </p>
+            <div class="btn-row">
+              <a href="#install" class="btn primary">Install sitekit</a>
+              <a href="/packages" class="btn">Browse the 15 packages</a>
+            </div>
+          </div>
+          <div class="code-panel" id="install">
+            <pre><span class="prompt">$</span> npm install -g @minimaz/sitekit
+<span class="prompt">$</span> mz init
+<span class="prompt">$</span> mz build
+<span class="prompt">$</span> mz serve <span class="prompt"># http://localhost:4173</span></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container pillar-grid">
+          <div class="pillar">
+            <h2>Dependency-light</h2>
+            <p>
+              The CSS, JS, JSON, Markdown, bundler and server packages have no runtime dependencies.
+              Only HTML minifying and TypeScript lean on one library each.
+            </p>
+          </div>
+          <div class="pillar">
+            <h2>Modular</h2>
+            <p>
+              Fifteen independently versioned <code>@minimaz/*</code> packages. Use the whole CLI,
+              or install just the minifier you need.
+            </p>
+          </div>
+          <div class="pillar">
+            <h2>Plain output</h2>
+            <p>
+              Pages stay standalone HTML documents. Output mirrors your source tree, with native ES
+              modules and no runtime.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="how">
+        <div class="container split">
+          <div>
+            <h2>One config file runs the build.</h2>
+            <p class="section-intro">
+              Point <code>minimaz.config.json</code> at your <code>src/</code> folder and
+              <code>mz build</code> does the rest.
+            </p>
+            <ol class="steps">
+              <li>
+                <span class="step-number">01</span>
+                <div>
+                  <h3>Scaffold</h3>
+                  <p>mz init creates a config and a starter site from a template.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-number">02</span>
+                <div>
+                  <h3>Write</h3>
+                  <p>Plain HTML, CSS and TypeScript in src/. No templating layer.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-number">03</span>
+                <div>
+                  <h3>Build</h3>
+                  <p>mz build bundles CSS, transpiles TS and minifies everything into dist/.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-number">04</span>
+                <div>
+                  <h3>Preview</h3>
+                  <p>mz serve hosts dist/ with live reload and clean URLs.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="code-panel">
+            <p class="code-label">minimaz.config.json</p>
+            <pre>
+{
+  "input": {
+    "dir": "./src",
+    "mapping": { "pages": "", "styles": "" }
+  },
+  "output": {
+    "dir": "./dist",
+    "replace": { "__DOMAIN__": "example.com" },
+    "css": { "bundling": true, "minify": true },
+    "js": { "bundling": false, "minify": true },
+    "html": { "minify": true }
+  },
+  "serve": { "port": 4173, "liveReload": true, "cleanUrls": true }
+}</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="packages">
+        <div class="container">
+          <h2>Fifteen packages, four layers.</h2>
+          <p class="section-intro">
+            Every package is published on its own. The CLI composes them, and you can too.
+          </p>
+          <div class="package-group" id="toolkit">
+            <div class="group-heading">
+              <h3>Toolkit</h3>
+              <p>What you install</p>
+            </div>
+            <div class="package-grid">
+              <article class="package">
+                <header>
+                  <h3>@minimaz/sitekit</h3>
+                  <span class="version">0.2.1</span>
+                </header>
+                <p>The published mz / minimaz binary. A thin wrapper over the CLI package.</p>
+              </article>
+            </div>
+          </div>
+          <div class="package-group" id="engine">
+            <div class="group-heading">
+              <h3>Build engine</h3>
+              <p>Commands, config and serving</p>
+            </div>
+            <div class="package-grid">
+              <article class="package">
+                <header>
+                  <h3>@minimaz/cli</h3>
+                  <span class="version">0.5.1</span>
+                </header>
+                <p>
+                  Implements every command: build, serve, init, template, docs, validate and more.
+                </p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/config</h3>
+                  <span class="version">0.4.1</span>
+                </header>
+                <p>Loads and validates minimaz.config.json.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/bundler</h3>
+                  <span class="version">0.3.0</span>
+                </header>
+                <p>Zero-dependency resolver for relative JS and TS import graphs.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/local-server</h3>
+                  <span class="version">0.3.1</span>
+                </header>
+                <p>Dependency-free static server with live reload, clean URLs and SPA fallback.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/templates</h3>
+                  <span class="version">0.3.0</span>
+                </header>
+                <p>Manages ~/.minimaz and ships the default, simple and docs templates.</p>
+              </article>
+            </div>
+          </div>
+          <div class="package-group" id="processors">
+            <div class="group-heading">
+              <h3>Processors</h3>
+              <p>Minify, transpile, validate</p>
+            </div>
+            <div class="package-grid">
+              <article class="package">
+                <header>
+                  <h3>@minimaz/css</h3>
+                  <span class="version">0.2.0</span>
+                </header>
+                <p>Dependency-free CSS minifier and @import bundler.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/js</h3>
+                  <span class="version">0.2.0</span>
+                </header>
+                <p>Dependency-free JavaScript minifier with scope-aware renaming.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/ts</h3>
+                  <span class="version">0.1.0</span>
+                </header>
+                <p>TypeScript and TSX transpiler. Strips types, no type-checking.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/html</h3>
+                  <span class="version">0.1.1</span>
+                </header>
+                <p>HTML minifier, with the HTML validator re-exported.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/json</h3>
+                  <span class="version">0.1.0</span>
+                </header>
+                <p>Dependency-free JSON parse, minify and format.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/markdown</h3>
+                  <span class="version">0.2.1</span>
+                </header>
+                <p>Dependency-free Markdown parser with HTML and PDF renderers.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/validate</h3>
+                  <span class="version">0.1.2</span>
+                </header>
+                <p>Structural validators for CSS, HTML, JS, TS and JSON.</p>
+              </article>
+            </div>
+          </div>
+          <div class="package-group" id="foundations">
+            <div class="group-heading">
+              <h3>Foundations</h3>
+              <p>Shared by every package</p>
+            </div>
+            <div class="package-grid">
+              <article class="package">
+                <header>
+                  <h3>@minimaz/core</h3>
+                  <span class="version">0.3.1</span>
+                </header>
+                <p>Filesystem helpers: path checks, JSON reads, copy and remove.</p>
+              </article>
+              <article class="package">
+                <header>
+                  <h3>@minimaz/logger</h3>
+                  <span class="version">0.2.1</span>
+                </header>
+                <p>Minimal structured logger and shared CLI error handling.</p>
+              </article>
+            </div>
+          </div>
+          <p class="btn-row"><a href="/packages" class="btn">Package details</a></p>
+        </div>
+      </section>
+
+      <section class="section alt" id="commands">
+        <div class="container">
+          <h2>Ten commands. <code>mz</code> or <code>minimaz</code>.</h2>
+          <p class="section-intro">The same binary, installed by <code>@minimaz/sitekit</code>.</p>
+          <ul class="command-list">
+            <li><code>build</code><span>Compile src/ into a minified dist/. Alias: b</span></li>
+            <li><code>serve</code><span>Serve dist/ locally with live reload.</span></li>
+            <li><code>init</code><span>Scaffold a new site from a template. Alias: i</span></li>
+            <li>
+              <code>template</code><span>List, save and delete global templates. Alias: t</span>
+            </li>
+            <li>
+              <code>config</code><span>Create or refresh the global ~/.minimaz settings.</span>
+            </li>
+            <li><code>docs</code><span>Build a Markdown docs site.</span></li>
+            <li><code>validate</code><span>Check CSS, HTML, JS, TS and JSON structure.</span></li>
+            <li><code>clear</code><span>Remove the output directory. Alias: c</span></li>
+            <li><code>version</code><span>Print the installed version. Alias: v</span></li>
+            <li><code>help</code><span>List commands and options. Alias: h</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="status">
+        <div class="container split">
+          <div>
+            <h2>Early, and honest about it.</h2>
+            <p>
+              Everything here is a <code>0.x</code> release. The build, serve and template commands
+              work today. The list on the right is what does not exist yet.
+            </p>
+          </div>
+          <ul class="notice-list">
+            <li>
+              <strong>Not yet: build cache.</strong>
+              <p>
+                There is no <code>@minimaz/cache</code> package. Every build starts from scratch.
+              </p>
+            </li>
+            <li>
+              <strong>Not yet: single-file JS bundles.</strong>
+              <p>JS output is one file per source file, loaded as native ES modules.</p>
+            </li>
+            <li><strong>Requires Node ≥ 24 and npm ≥ 11.</strong></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <div>
+          <a class="brand" href="/" aria-label="minimaz – home"
+            ><span class="wordmark">minima<span>Z</span></span></a
+          >
+          <p>A small toolkit for static sites, by Zeller Industries.</p>
+        </div>
+        <div>
+          <h2 class="footer-title">Explore</h2>
+          <ul class="reset footer-links">
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/packages">Packages</a></li>
+            <li><a href="/#commands">CLI</a></li>
+            <li><a href="/#status">Status</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Elsewhere</h2>
+          <ul class="reset footer-links">
+            <li><a href="__GITHUB_URL__" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="__NPM_URL__" rel="noopener noreferrer">npm</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">© 2026 Zeller Industries.</div>
+    </footer>
+  </body>
+</html>

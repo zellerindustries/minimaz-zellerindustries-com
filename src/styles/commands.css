@@ -1,0 +1,45 @@
+.command-list {
+  display: grid;
+  gap: 0 var(--space-lg);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+}
+
+.command-list li {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: baseline;
+  padding-block: var(--space-sm);
+  border-top: 1px solid var(--clr-border);
+}
+
+.command-list code {
+  min-width: 5.5rem;
+  color: var(--clr-text-main);
+  font-weight: 500;
+}
+
+.command-list span {
+  color: var(--clr-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.notice-list {
+  display: grid;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notice-list li {
+  padding-left: var(--space-sm);
+  border-left: 4px solid var(--clr-accent);
+}
+
+.notice-list p {
+  margin: 0;
+  color: var(--clr-text-muted);
+}

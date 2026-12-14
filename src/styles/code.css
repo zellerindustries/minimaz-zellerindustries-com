@@ -1,0 +1,27 @@
+/* Dark code panels: the install box and the config sample. */
+.code-panel {
+  padding: var(--space-md);
+  background: var(--clr-code);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+}
+
+.code-panel pre {
+  margin: 0;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  line-height: 1.8;
+}
+
+.code-label {
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--clr-text-muted);
+}
+
+.prompt {
+  color: var(--clr-text-muted);
+  user-select: none;
+}

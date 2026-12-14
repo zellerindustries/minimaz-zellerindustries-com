@@ -1,0 +1,25 @@
+{
+  "input": {
+    "dir": "./src",
+    "mapping": { "pages": "", "styles": "", "public": "" },
+    "exclude": [],
+    "externals": {
+      "./node_modules/@fontsource-variable/quicksand/files/quicksand-latin-wght-normal.woff2": "fonts/quicksand-latin-wght-normal.woff2",
+      "./node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "fonts/inter-latin-wght-normal.woff2",
+      "./node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2": "fonts/jetbrains-mono-latin-wght-normal.woff2"
+    }
+  },
+  "output": {
+    "dir": "./dist",
+    "replace": {
+      "__SITE_URL__": "https://minimaz.zellerindustries.com",
+      "__SITE_DOMAIN__": "minimaz.zellerindustries.com",
+      "__GITHUB_URL__": "https://github.com/zellerindustries",
+      "__NPM_URL__": "https://www.npmjs.com/package/@minimaz/sitekit",
+      "__ROBOTS__": "noindex, nofollow"
+    },
+    "css": { "bundling": true, "minify": true },
+    "js": { "bundling": false, "minify": true },
+    "html": { "minify": true }
+  }
+}

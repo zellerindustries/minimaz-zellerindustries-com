@@ -1,0 +1,8 @@
+# minimaz
+
+> A small toolkit that turns plain HTML, CSS and TypeScript into a minified static site. One config file, one command, fifteen independent @minimaz packages.
+
+## Pages
+
+- [Home](https://minimaz.zellerindustries.com/): what minimaz is, how a build works, the CLI commands and the current status
+- [Packages](https://minimaz.zellerindustries.com/packages): every @minimaz package with its version and purpose

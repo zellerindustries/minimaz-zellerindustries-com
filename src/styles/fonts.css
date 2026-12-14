@@ -1,0 +1,24 @@
+/* Self-hosted variable fonts, copied to /fonts by input.externals: Quicksand (display and wordmark), Inter (body), JetBrains Mono (code). */
+@font-face {
+  font-family: 'Quicksand Variable';
+  src: url('/fonts/quicksand-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Variable';
+  src: url('/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}

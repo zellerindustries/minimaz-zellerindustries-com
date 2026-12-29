@@ -21,5 +21,6 @@
     "css": { "bundling": true, "minify": true },
     "js": { "bundling": false, "minify": true },
     "html": { "minify": true }
-  }
+  },
+  "serve": { "cleanUrls": true }
 }

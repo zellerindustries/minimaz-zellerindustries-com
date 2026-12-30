@@ -16,7 +16,7 @@
       "__SITE_DOMAIN__": "minimaz.zellerindustries.com",
       "__GITHUB_URL__": "https://github.com/zellerindustries",
       "__NPM_URL__": "https://www.npmjs.com/package/@minimaz/sitekit",
-      "__ROBOTS__": "noindex, nofollow"
+      "__ROBOTS__": "index, follow"
     },
     "css": { "bundling": true, "minify": true },
     "js": { "bundling": false, "minify": true },
